@@ -1,13 +1,13 @@
 <!doctype html><html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="no-referrer"><meta name="theme-color" content="#fbfaf8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-8D6aneLf2QdrmjxbwQjY2HSsB9rfKulg0UQfqcqR08E=' 'sha256-bO9662JMnjfduyQHXABS31g1XIhLESJIjvVCasaJouA='; style-src 'unsafe-inline'; img-src 'self' data:; manifest-src 'self'; worker-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
-<title>滤见</title><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./192.png"><link rel="apple-touch-icon" href="./180.png">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-KQGumIpXGvORwg9nar0Z7WgPNfqRtDV8QNxTIeUP3q4=' 'sha256-kMMIXfI85wP21G2YCiaw68hka8IauyZgAYX3BaIfIVI='; style-src 'unsafe-inline'; img-src 'self' data:; manifest-src 'self'; worker-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="lvjian-version" content="1.1.0"><title>滤见</title><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./192.png"><link rel="apple-touch-icon" href="./180.png">
 <style id="design">
 *{box-sizing:border-box}body{color:#201f1d;background:#fbfaf8;margin:0;font:16px/1.65 system-ui,sans-serif}main{width:min(88vw,435px);margin:0 auto;padding:calc(7vh + env(safe-area-inset-top)) 0 32px}
 header{display:flex;align-items:center;gap:12px;font-size:23px;font-weight:750}img{border-radius:13px}header span{margin-left:auto;font-size:13px;font-weight:400;color:#81591f}h1{font-size:28px;margin:34px 0 0;letter-spacing:.04em}p{margin:6px 0 20px;color:#68635c;font-size:14px}input,button{font:inherit;border-radius:12px;min-height:50px;padding:10px 14px;display:block;width:100%;border:1px solid #dbd7cf;background:#fff;color:#262320}input:focus{outline:2px solid #a98243}label{font-weight:550;display:block;font-size:14px;margin:17px 0 5px}button{margin-top:23px;background:linear-gradient(110deg,#f4d798,#e5bd75);font-weight:650;border:none;cursor:pointer}button:disabled{opacity:.6}a,summary{color:#80581d;cursor:pointer}details{font-size:14px;border-top:1px solid #e0ddd6;margin-top:18px;padding-top:16px}summary{font-weight:550}#msg{color:#943e1a;font-size:14px}#install,#renew{padding:6px 0;min-height:38px;background:transparent;font-size:14px;color:#795427;margin-top:8px}small{color:#71695f;display:block;font-size:13px;margin-top:10px}[hidden]{display:none!important}
 </style></head><body>
-<main><header><img width="46" height="46" src="./192.png" alt="">滤见<span>私人版</span></header>
+<main><header><img width="46" height="46" src="./192.png" alt="">滤见<span>私人版　v1.1.0</span></header>
 <h1 id="heading">连接私人日报</h1><p id="intro">日报从你的 GitHub 私有仓库读取，观察记录加密保存在这台设备上。</p>
 <form id="login" autocomplete="off">
 <div id="setup"><div id="repoentry"><label for="source">日报仓库名称</label><input id="source" placeholder="仅输入私有仓库名" autocapitalize="none" spellcheck="false"></div><label for="token">GitHub 细粒度只读令牌</label>
@@ -21,4 +21,4 @@ header{display:flex;align-items:center;gap:12px;font-size:23px;font-weight:750}i
 <button hidden id="install">安装滤见到桌面</button>
 <details><summary>如何添加到手机桌面？</summary><p>请在 Chrome 中打开本页，轻点右上角 ⋮，选择「添加到主屏幕」或「安装应用」。建议从桌面图标打开后再做首次连接。</p></details>
 <noscript>请启用 JavaScript。</noscript></main>
-<script src="./boot.js" integrity="sha256-8D6aneLf2QdrmjxbwQjY2HSsB9rfKulg0UQfqcqR08E="></script></body></html>
+<script src="./boot-1.1.0.js" integrity="sha256-KQGumIpXGvORwg9nar0Z7WgPNfqRtDV8QNxTIeUP3q4="></script></body></html>
